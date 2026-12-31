@@ -1,0 +1,22 @@
+{
+  "name": "tjati",
+  "version": "1.0.1",
+  "description": "Work with your Tjati tasks, goals, habits and notes from Claude: review your day or week, keep notes, and fix a task from its description and attachments.",
+  "author": {
+    "name": "Tjati",
+    "email": "support@tjati.com",
+    "url": "https://tjati.com"
+  },
+  "homepage": "https://tjati.com/agent/",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://tjati.com/privacy/",
+  "keywords": [
+    "tjati",
+    "tasks",
+    "notes",
+    "productivity",
+    "mcp"
+  ],
+  "repository": "https://github.com/burgeoning-labs/tjati-skills"
+}

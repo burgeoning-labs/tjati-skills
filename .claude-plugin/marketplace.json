@@ -1,0 +1,18 @@
+{
+  "name": "tjati",
+  "owner": {
+    "name": "Tjati",
+    "email": "support@tjati.com"
+  },
+  "metadata": {
+    "description": "Tjati for Claude: your tasks, goals, habits and notes, with skills to use them well."
+  },
+  "plugins": [
+    {
+      "name": "tjati",
+      "source": "./plugins/tjati",
+      "description": "Work with your Tjati tasks, goals, habits and notes from Claude: review your day or week, keep notes, and fix a task from its description and attachments.",
+      "category": "productivity"
+    }
+  ]
+}
